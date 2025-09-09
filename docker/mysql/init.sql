@@ -1,0 +1,4 @@
+CREATE DATABASE IF NOT EXISTS gestion_pagos;
+CREATE USER IF NOT EXISTS 'laravel'@'%' IDENTIFIED BY 'secret';
+GRANT ALL PRIVILEGES ON gestion_pagos.* TO 'laravel'@'%';
+FLUSH PRIVILEGES;
